@@ -1,0 +1,144 @@
+
+
+.service-container {
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7fa;
+  min-height: 100vh;
+}
+
+.service-header {
+  font-size: 2.5rem;
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 2rem;
+  font-weight: bold;
+}
+
+.category-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.category-btn {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  background-color: #ecf0f1;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.category-btn.active {
+  background-color: #2ecc71;
+  color: white;
+  font-weight: bold;
+  transform: scale(1.05);
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.service-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.5rem auto;
+  max-width: 900px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-info {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.service-img {
+  width: 180px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.service-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #34495e;
+  margin-bottom: 0.3rem;
+}
+
+.service-rating {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  color: #f39c12;
+}
+
+.service-price {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #27ae60;
+}
+
+.service-price::before {
+  content: "💰 ";
+}
+
+.service-rating span:first-child::before {
+  content: "⭐ ";
+}
+
+.service-rating span:last-child::before {
+  content: "🗣 ";
+}
+
+.add-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-btn:hover {
+  background-color: #2980b9;
+}
+
+p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  font-size: 1.1rem;
+  color: #2980b9;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  display: inline-block;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #1abc9c;
+}
+
+.bts {
+  position: absolute;     /* Place it in relation to the page */
+  left: 25%;              /* Go to 25% of page width */
+  transform: translateX(-50%); /* Shift back half its own width so it's centered at that point */
+}
