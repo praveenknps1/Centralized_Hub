@@ -8,9 +8,22 @@ function Service() {
 
   const categories = {
     Home: ["🏠 Kitchen", "🛁 Bathroom", "🛏️ Room's", "🏡 Full Home"],
-    Fitness: ["💪 Personal Training", "🧘 Yoga", "🏋️ Gym Memberships", "🥗 Diet Plans"],
-    HealthCare: ["👨‍⚕️ Doctor Consultation", "💊 Medicine Delivery", "🚑 Emergency Services"],
-    "Travel Tickets": ["✈️ Flight Booking", "🚆 Train Tickets", "🚌 Bus Reservations"],
+    Fitness: [
+      "💪 Personal Training",
+      "🧘 Yoga",
+      "🏋️ Gym Memberships",
+      "🥗 Diet Plans",
+    ],
+    HealthCare: [
+      "👨‍⚕️ Doctor Consultation",
+      "💊 Medicine Delivery",
+      "🚑 Emergency Services",
+    ],
+    "Travel Tickets": [
+      "✈️ Flight Booking",
+      "🚆 Train Tickets",
+      "🚌 Bus Reservations",
+    ],
     "Ride Booking": ["🚗 Car Rentals", "🏍️ Bike Rentals", "🚕 Taxi Services"],
   };
 
@@ -46,19 +59,18 @@ function Service() {
               </li>
             ))}
           </ul>
-          
         </div>
-        
       </div>
       <div className="bts">
-           <br /> <br />
-          <button onClick={() => navigate("/home")} className="home-button">
-    🏠 Go to Home
-  </button> <br /> <br />
-  <button onClick={() => navigate(-1)} className="recent-button">
-  To Recent Page📄
-  </button>
-        </div>
+        <br /> <br />
+        <button onClick={() => navigate("/home")} className="home-button">
+          🏠 Go to Home
+        </button>{" "}
+        <br /> <br />
+        <button onClick={() => navigate(-1)} className="recent-button">
+          To Recent Page📄
+        </button>
+      </div>
     </div>
   );
 }

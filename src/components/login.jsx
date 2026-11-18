@@ -21,7 +21,7 @@ function Login() {
     const matchedUser = storedUsers.find(
       (user) =>
         user.username === formData.username &&
-        user.password === formData.password
+        user.password === formData.password,
     );
 
     if (matchedUser) {
@@ -41,54 +41,54 @@ function Login() {
 
   return (
     <>
-      
       <div className="page-wrapper">
-  {/* Heading */}
-  <h1 className="hub-title">
-    Welcome to the <span>Centralized Hub</span> to get Best Experience
-  </h1>
+        {/* Heading */}
+        <h1 className="hub-title">
+          Welcome to the <span>Centralized Hub</span> to get Best Experience
+        </h1>
 
-  {/* Form + Image container */}
-  <div className="page-container">
-    {/* Left side: Login form */}
-    <div className="login-container">
-      <form className="login-form" onSubmit={handleSubmit}>
-        <input
-          className="login-input"
-          type="text"
-          placeholder="Username"
-          name="username"
-          value={formData.username}
-          onChange={handleChange}
-          required
-        />
-        <input
-          className="login-input"
-          type="password"
-          placeholder="Password"
-          name="password"
-          value={formData.password}
-          onChange={handleChange}
-          required
-        />
-        <input className="login-button" type="submit" value="Login" />
-      </form>
+        {/* Form + Image container */}
+        <div className="page-container">
+          {/* Left side: Login form */}
+          <div className="login-container">
+            <form className="login-form" onSubmit={handleSubmit}>
+              <input
+                className="login-input"
+                type="text"
+                placeholder="Username"
+                name="username"
+                value={formData.username}
+                onChange={handleChange}
+                required
+              />
+              <input
+                className="login-input"
+                type="password"
+                placeholder="Password"
+                name="password"
+                value={formData.password}
+                onChange={handleChange}
+                required
+              />
+              <input className="login-button" type="submit" value="Login" />
+            </form>
 
-      <p className="login-register-text">
-        Haven't registered yet?{" "}
-        <Link to="/signup" className="login-link">Register</Link>
-      </p>
+            <p className="login-register-text">
+              Haven't registered yet?{" "}
+              <Link to="/signup" className="login-link">
+                Register
+              </Link>
+            </p>
 
-      <ToastContainer />
-    </div>
+            <ToastContainer />
+          </div>
 
-    {/* Right side: Image */}
-    <div className="image-container">
-      <img src="/hub.png" alt="Login illustration" />
-    </div>
-  </div>
-</div>
-
+          {/* Right side: Image */}
+          <div className="image-container">
+            <img src="/hub.png" alt="Login illustration" />
+          </div>
+        </div>
+      </div>
     </>
   );
 }
